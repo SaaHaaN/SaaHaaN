@@ -4,9 +4,9 @@
 
 **Computer Engineer · Software Engineer · AI & Data**
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-sahanaytk.com-111827?style=for-the-badge&logo=googlechrome&logoColor=38BDF8)](https://www.sahanaytk.com/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Sahan_Aytekin-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sahanaytekin/)
-[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sahanaytkn@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-sahanaytk.com-1e293b?style=flat&logo=googlechrome&logoColor=94a3b8&labelColor=0f172a)](https://www.sahanaytk.com/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-1e293b?style=flat&logo=linkedin&logoColor=93c5fd&labelColor=0f172a)](https://www.linkedin.com/in/sahanaytekin/)
+[![Email](https://img.shields.io/badge/Email-Contact-1e293b?style=flat&logo=gmail&logoColor=fca5a5&labelColor=0f172a)](mailto:sahanaytkn@gmail.com)
 
 </div>
 
@@ -91,7 +91,5 @@ Computer Engineering graduate focused on **software development, artificial inte
 <div align="center">
 
 **I build reliable systems from data, AI models, and clean software architecture.**
-
-[Portfolio](https://www.sahanaytk.com/) · [LinkedIn](https://www.linkedin.com/in/sahanaytekin/) · [Email](mailto:sahanaytkn@gmail.com)
 
 </div>
