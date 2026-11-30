@@ -62,21 +62,6 @@ Computer Engineering graduate focused on **software development, artificial inte
   </table>
 </div>
 
-## GitHub
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=SaaHaaN&show_icons=true&hide_border=true&theme=transparent&title_color=38BDF8&icon_color=38BDF8&text_color=CBD5E1">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=SaaHaaN&show_icons=true&hide_border=true&theme=default" alt="GitHub stats">
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=SaaHaaN&layout=compact&hide_border=true&theme=transparent&title_color=38BDF8&text_color=CBD5E1">
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SaaHaaN&layout=compact&hide_border=true&theme=default" alt="Top languages">
-</picture>
-
-</div>
-
 ## Contribution Arcade
 
 <div align="center">
