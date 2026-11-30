@@ -22,7 +22,7 @@
 
 ## About
 
-Computer Engineering graduate focused on **software development, artificial intelligence, and data engineering**. I build practical solutions in Python and Java, with experience in computer vision, deep learning, data processing, SQL, Docker, and Apache Airflow.
+Computer Engineering graduate focused on **software development, artificial intelligence, and data engineering**. I build practical solutions in Python and Java, with experience in computer vision, deep learning, data processing, SQL, and Apache Airflow.
 
 - Based in Istanbul, Turkey
 - Interested in AI applications, data workflows, backend systems, and software engineering
@@ -31,7 +31,7 @@ Computer Engineering graduate focused on **software development, artificial inte
 ## Tech Stack
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=python,java,c,cpp,mysql,git,github,docker,flask,sklearn,opencv,vscode&perline=6" alt="Technical skills">
+  <img src="https://skillicons.dev/icons?i=python,java,mysql,git,github,flask,sklearn,opencv,vscode&perline=9" alt="Technical skills">
 </div>
 
 <div align="center">
@@ -51,15 +51,15 @@ Computer Engineering graduate focused on **software development, artificial inte
   <table>
     <tr>
       <td align="center">
-        <img src="./assets/read1.webp" alt="Code in motion" width="240">
+        <img src="./assets/read1.webp" alt="Code in motion" width="240" height="300">
         <br><strong>Code &amp; Systems</strong>
       </td>
       <td align="center">
-        <img src="./assets/read4.webp" alt="Clouds forming a visual spiral" width="240">
+        <img src="./assets/read4.webp" alt="Clouds forming a visual spiral" width="240" height="300">
         <br><strong>Visual Intelligence</strong>
       </td>
       <td align="center">
-        <img src="./assets/read7.webp" alt="A person looking into a cosmic landscape" width="240">
+        <img src="./assets/read7.webp" alt="A person looking into a cosmic landscape" width="240" height="300">
         <br><strong>Ideas in Motion</strong>
       </td>
     </tr>
@@ -85,18 +85,10 @@ Computer Engineering graduate focused on **software development, artificial inte
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SaaHaaN/SaaHaaN/output/github-contribution-grid-snake-dark.gif">
-    <img src="https://raw.githubusercontent.com/SaaHaaN/SaaHaaN/output/github-contribution-grid-snake.gif" alt="Animated snake game based on my GitHub contribution graph">
+    <source media="(prefers-color-scheme: dark)" srcset="https://github.com/SaaHaaN/SaaHaaN/raw/refs/heads/output/github-contribution-grid-snake-dark.gif">
+    <img src="https://github.com/SaaHaaN/SaaHaaN/raw/refs/heads/output/github-contribution-grid-snake.gif" alt="Animated snake game based on my GitHub contribution graph">
   </picture>
 </div>
-
-## Experience
-
-**Data Analytics & Artificial Intelligence Intern** — Turk Telekom  
-`Python` `Data Analysis` `Visualization`
-
-**Data Engineering Intern** — Yolda.com  
-`Docker` `Apache Airflow` `Amazon S3` `SQL`
 
 ---
 
