@@ -1,10 +1,6 @@
 # <div align="center">Şahan Aytekin</div>
 
 <div align="center">
-  <img src="./assets/portrait.webp" alt="Şahan Aytekin" width="100%">
-</div>
-
-<div align="center">
 
 **Computer Engineer · Software Engineer · AI & Data**
 
